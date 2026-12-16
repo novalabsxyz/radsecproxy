@@ -21,6 +21,8 @@ unreleased changes
 	Bug Fixes:
 	- Fix startup fails when using address-sanitizer
 	- Fix failing authenticator validation (race condition) closes TLS connection (#208)
+	- Reverse CoA: leave Proxy-State out at the final hop and restore the originator's
+	  on every answer, the proxy's own 502 included
 
 2026-08-10 1.11.4
 	Bug Fixes:
